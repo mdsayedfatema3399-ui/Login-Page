@@ -1,0 +1,264 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  font-family: "Inter", Arial, sans-serif;
+  background: url("Test.png") center / cover no-repeat fixed;
+  color: white;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background:
+    radial-gradient(circle at center, rgba(0, 0, 0, 0.12), rgba(0, 0, 0, 0.72)),
+    rgba(0, 0, 0, 0.28);
+  z-index: -1;
+}
+
+.page {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+}
+
+.login-card {
+  width: min(100%, 440px);
+  padding: 42px 34px;
+  border-radius: 30px;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  background: rgba(20, 18, 16, 0.42);
+  backdrop-filter: blur(22px);
+  -webkit-backdrop-filter: blur(22px);
+  box-shadow: 0 30px 90px rgba(0, 0, 0, 0.58);
+  text-align: center;
+}
+
+.avatar {
+  width: 82px;
+  height: 82px;
+  margin: 0 auto 22px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  border: 3px solid #9d6cff;
+  background: rgba(255, 255, 255, 0.08);
+  font-size: 34px;
+}
+
+h1 {
+  font-size: 32px;
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  color: rgba(255, 255, 255, 0.72);
+  margin-bottom: 34px;
+}
+
+.input-box {
+  height: 58px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 0 16px;
+  margin-top: 16px;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  background: rgba(255, 255, 255, 0.09);
+}
+
+.input-box:focus-within {
+  border-color: rgba(157, 108, 255, 0.95);
+  box-shadow: 0 0 0 4px rgba(157, 108, 255, 0.14);
+}
+
+.icon {
+  opacity: 0.9;
+}
+
+.input-box input {
+  flex: 1;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: white;
+  font-size: 15px;
+}
+
+.input-box input::placeholder {
+  color: rgba(255, 255, 255, 0.62);
+}
+
+#togglePassword {
+  border: none;
+  background: transparent;
+  color: #b995ff;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.error {
+  display: block;
+  min-height: 16px;
+  margin-top: 6px;
+  text-align: left;
+  color: #fecaca;
+  font-size: 12px;
+}
+
+.row {
+  margin: 16px 0 26px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  font-size: 14px;
+}
+
+.remember {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.row a {
+  color: #b995ff;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.sign-in {
+  width: 100%;
+  height: 58px;
+  border: none;
+  border-radius: 14px;
+  color: white;
+  font-size: 16px;
+  font-weight: 800;
+  cursor: pointer;
+  background: linear-gradient(135deg, #a855f7, #2563eb);
+  box-shadow: 0 18px 45px rgba(37, 99, 235, 0.32);
+}
+
+.sign-in:hover {
+  transform: translateY(-2px);
+}
+
+.divider {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin: 28px 0 20px;
+  color: rgba(255, 255, 255, 0.65);
+  font-size: 13px;
+}
+
+.divider span {
+  flex: 1;
+  height: 1px;
+  background: rgba(255, 255, 255, 0.22);
+}
+
+.socials {
+  display: flex;
+  justify-content: center;
+  gap: 22px;
+}
+
+.socials button {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  background: rgba(255, 255, 255, 0.08);
+  color: white;
+  font-size: 20px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.success {
+  min-height: 20px;
+  margin-top: 18px;
+  color: #bbf7d0;
+  font-weight: 700;
+}
+
+@media (max-width: 480px) {
+  .login-card {
+    padding: 32px 22px;
+  }
+
+  h1 {
+    font-size: 27px;
+  }
+
+  .row {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+  @media (max-width: 600px) {
+  body {
+    background-position: center;
+    background-size: cover;
+    overflow-x: hidden;
+  }
+
+  .page {
+    min-height: 100vh;
+    padding: 16px;
+  }
+
+  .login-card {
+    width: 100%;
+    max-width: 360px;
+    padding: 28px 20px;
+    border-radius: 24px;
+  }
+
+  .avatar {
+    width: 68px;
+    height: 68px;
+    font-size: 28px;
+    margin-bottom: 18px;
+  }
+
+  h1 {
+    font-size: 26px;
+  }
+
+  .subtitle {
+    font-size: 14px;
+    margin-bottom: 24px;
+  }
+
+  .input-box {
+    height: 52px;
+    font-size: 14px;
+  }
+
+  .row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .sign-in {
+    height: 52px;
+  }
+
+  .socials button {
+    width: 46px;
+    height: 46px;
+  }
+}
+}
